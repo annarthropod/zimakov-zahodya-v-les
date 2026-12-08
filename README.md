@@ -3,3 +3,4 @@
 **Автор:** Виталий Зимаков  
 **Послесловие:** Александр Скидан  
 **Год издания:** 2025  
+### **[Читать и скачать книгу (PDF)]([https://github.com](https://github.com/annarthropod/zimakov-zahodya-v-les))**
